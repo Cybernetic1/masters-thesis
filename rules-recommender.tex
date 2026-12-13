@@ -1,0 +1,58 @@
+\begin{tikzpicture}[>=stealth]
+  \definecolor{white1}{HTML}{ECECEC}
+  \definecolor{lightgray1}{HTML}{CCCCCC}
+  \definecolor{gray1}{HTML}{999999}
+  \definecolor{lightgray2}{HTML}{5599FF}
+  \fill[white1, fill opacity=1, line cap=round] (3.33,5.31) ellipse[x radius=1.09cm, y radius=0.36cm];
+  \fill[lightgray1, fill opacity=1, line cap=round] (3.33,5.32) ellipse[x radius=0.7cm, y radius=0.27cm];
+  \draw[line width=0.76pt, fill opacity=1, line cap=round] (4.7,3.987)
+    .. controls (4.71,3.837) and (4.39,3.707) .. (4,3.707)
+    .. controls (3.61,3.707) and (3.28,3.837) .. (3.3,3.987)
+    .. controls (3.32,4.297) and (3.61,4.207) .. (4,4.257)
+    .. controls (4.44,4.317) and (4.68,4.347) .. (4.7,3.987)
+    -- cycle;
+  \draw[line width=0.76pt, fill opacity=1, line cap=round] (2.29,5.84)
+    -- (5.15,5.84)
+    -- (4.26,4.79)
+    -- (1.4,4.79)
+    -- cycle;
+  \begin{scope}[transform shape, rotate around={49.91:(0,10)}]
+    \node[anchor=base west, font={\scriptsize}] at (-1.1,3.13) {state space};
+  \end{scope}
+  \node[anchor=base west, font={\scriptsize}] at (3.34,3.42) {set of rules};
+  \node[anchor=base west, font={\scriptsize}] at (3.96,6.06) {current state};
+  \fill[gray1, fill opacity=1, line cap=round] (3.31,5.32) ellipse[x radius=0.39cm, y radius=0.14cm];
+  \node[anchor=base west, font={\tiny}] at (3.12,5.3) {●};
+  \node[text=lightgray2, anchor=base west, font={\tiny}] at (2.04,5.06) {●};
+  \node[text=lightgray2, anchor=base west, font={\tiny}] at (3.33,3.86) {●};
+  \node[text=lightgray2, anchor=base west, font={\tiny}] at (3.63,3.87) {●};
+  \node[text=lightgray2, anchor=base west, font={\tiny}] at (3.85,4.05) {●};
+  \node[text=lightgray2, anchor=base west, font={\tiny}] at (4.36,3.9) {●};
+  \node[text=lightgray2, anchor=base west, font={\tiny}] at (4.1,3.84) {●};
+  \node[text=lightgray2, anchor=base west, font={\tiny}] at (3.5,4.07) {●};
+  \node[text=lightgray2, anchor=base west, font={\tiny}] at (2.52,5.44) {●};
+  \node[text=lightgray2, anchor=base west, font={\tiny}] at (2.8,5.39) {●};
+  \node[text=lightgray2, anchor=base west, font={\tiny}] at (3.78,5.33) {●};
+  \node[text=lightgray2, anchor=base west, font={\tiny}] at (3.02,5.19) {●};
+  \node[text=lightgray2, anchor=base west, font={\tiny}] at (2.75,5.1) {●};
+  \node[text=lightgray2, anchor=base west, font={\tiny}] at (3.49,5.11) {●};
+  \node[text=lightgray2, anchor=base west, font={\tiny}] at (3.98,5.11) {●};
+  \draw[line width=0.25pt] (3.96,6.06)
+    .. controls (3.67,5.91) and (3.45,5.74) .. (3.29,5.31);
+  \draw[line width=0.38pt, ->] (3.51,4.01)
+    .. controls (3.11,4.11) and (2.29,4.52) .. (2.15,4.99);
+  \draw[line width=0.38pt, ->] (3.96,3.9)
+    .. controls (3.62,4.17) and (3.23,4.61) .. (3.1,5.12);
+  \draw[line width=0.38pt, ->] (4.19,4.05)
+    .. controls (3.85,4.32) and (3.93,4.62) .. (4.03,5.05);
+  \node[text=lightgray2, anchor=base west, font={\tiny}] at (4.14,4.01) {●};
+  \node[text=lightgray2, anchor=base west, font={\tiny}] at (3.45,3.96) {●};
+  \node[text=lightgray2, anchor=base west, font={\tiny}] at (3.89,3.87) {●};
+  \draw[line width=0.25pt] (2.76,5.7)
+    .. controls (2.94,5.82) and (3,5.96) .. (3.09,6.28)
+    .. controls (3.25,6.86) and (3.37,6.7) .. (3.51,6.25)
+    .. controls (3.58,6.04) and (3.66,5.83) .. (3.89,5.74);
+  \node[anchor=base west, font={\scriptsize}] at (1.76,6.94) {probability distribution};
+  \draw[line width=0.38pt, dash pattern=on 2.28pt off 2.28pt] (3.29,6.78) -- (3.29,4.4);
+\node[anchor=base west, font={\scriptsize}] at (2.02,4.19) {$\rho$};
+\end{tikzpicture}
